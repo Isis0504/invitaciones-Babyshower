@@ -50,6 +50,6 @@ export const invitados = {
   'fredy-y-flia': { nombre: 'Sr. Fredy Torres y familia', regalos: ['Pañales', 'Pañitos'] },
   eduardo: { nombre: 'Eduardo Bocanegra', regalos: ['Pañales', 'Pañitos'] },
   steveen: { nombre: 'Steveen Sanchez', regalos: ['Pañales', 'Pañitos'] },
-  'niña-y-familia': { nombre: 'La niña y familia', regalos: ['Pañales', 'Semanario'] },
+  'nina-y-familia': { nombre: 'La niña y familia', regalos: ['Pañales', 'Semanario'] },
   'nita-y-mama': { nombre: '⁠Nita y mamá', regalos: ['Pañales', 'Pañitos'] },
 };
